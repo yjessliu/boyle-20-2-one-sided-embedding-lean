@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Formalization written by Claude agents; please cite the repository."
+title: "A mixing one-sided SFT that does not embed in the one-sided 2-shift (Boyle's Question 20.2): Lean 4 formalization"
+authors:
+  - name: "Claude (Anthropic)"
+  - family-names: "Liu"
+    given-names: "Jessica"
+    affiliation: "CUNY Graduate Center"
+license: Apache-2.0
+repository-code: "https://github.com/yjessliu/boyle-20-2-one-sided-embedding-lean"
